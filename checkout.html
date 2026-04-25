@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- BANNER -->
+<div id="successBanner">Ordine completato con successo!</div>
+
+<header>
+  <div class="container">
+    <h1>Checkout</h1>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+
+    <h2>Dati di spedizione</h2>
+
+    <form id="checkoutForm">
+      <input type="text" placeholder="Nome e Cognome" required><br><br>
+      <input type="text" placeholder="Indirizzo" required><br><br>
+      <input type="text" placeholder="Città" required><br><br>
+
+      <h2>Pagamento</h2>
+
+      <input type="text" placeholder="Numero carta" required><br><br>
+      <input type="text" placeholder="Scadenza" required><br><br>
+      <input type="text" placeholder="CVV" required><br><br>
+
+      <button type="submit">Conferma ordine</button>
+    </form>
+
+  </div>
+</section>
+
+<script>
+  document.getElementById("checkoutForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const banner = document.getElementById("successBanner");
+
+    banner.classList.add("show");
+
+    setTimeout(() => {
+      banner.classList.remove("show");
+    }, 3000);
+  });
+</script>
+
+</body>
+</html>
+

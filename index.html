@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tocco da Chef</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <h1>Tocco da Chef</h1>
+        <nav>
+            <a href="#prodotto">Prodotto</a>
+            <a href="#processo">Processo</a>
+            <a href="#ricette">Ricette</a>
+            <a href="#mappa">Ristoranti</a>
+            <a href="#social">Social</a>
+            <a href="#shop">Shop</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h2>L’alta cucina a casa tua</h2>
+        <button onclick="scrollToSection('shop')">Acquista ora</button>
+    </div>
+</section>
+
+<!-- PRODOTTO -->
+<section id="prodotto">
+    <div class="container">
+        <h2>Il Prodotto</h2>
+
+        <div class="prodotto-grid">
+            <img src="vasetto.jpg" alt="Vasetto">
+
+            <div>
+                <p>
+                    “Tocco da Chef” nasce per ridurre l’imprevedibilità del pomodoro fresco.
+                    La precottura a bassa temperatura stabilizza l’acidità preservando la componente aromatica.
+                </p>
+
+                <p>
+                    Il prodotto si posiziona tra materia prima e semilavorato: elimina variabili critiche
+                    e permette di entrare direttamente nella fase utile della cucina.
+                </p>
+
+                <p>
+                    Obiettivo: equilibrio perfetto tra dolcezza e acidità con tempi ridotti.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESSO -->
+<section id="processo" class="dark">
+    <div class="container">
+        <h2>Il Processo</h2>
+
+        <div class="timeline">
+            <div>
+                <h3>Materia prima</h3>
+                <p>Pomodori raccolti a piena maturazione</p>
+            </div>
+
+            <div>
+                <h3>Precottura</h3>
+                <p>
+                    Trattamento termico breve e mirato per stabilizzare l’acidità senza cuocere completamente il prodotto.
+                </p>
+            </div>
+
+            <div>
+                <h3>Controllo qualità</h3>
+                <p>Verifica della densità e dell’equilibrio aromatico</p>
+            </div>
+
+            <div>
+                <h3>Risultato</h3>
+                <p>Base pronta, stabile e professionale</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RICETTE -->
+<section id="ricette">
+    <div class="container">
+        <h2>Ricettario</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="spaghetti.jpg" alt="">
+                <h3>Spaghetti al pomodoro</h3>
+                <p>Pronto in 10 minuti</p>
+            </div>
+
+            <div class="card">
+                <img src="pizza.jpg" alt="">
+                <h3>Pizza gourmet</h3>
+                <p>Qualità da ristorante</p>
+            </div>
+
+            <div class="card">
+                <img src="sugo.jpg" alt="">
+                <h3>Sugo veloce</h3>
+                <p>Base perfetta per ogni piatto</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MAPPA -->
+<section id="mappa">
+    <div class="container">
+        <h2>Ristoranti che utilizzano Tocco da Chef</h2>
+
+        <iframe
+                src="https://maps.google.com/maps?q=napoli%20ristoranti&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="400">
+        </iframe>
+    </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+    <div class="container">
+        <h2>Acquista</h2>
+
+        <div class="product">
+            <img src="vasetto.jpg" alt="Vasetto">
+            <h3>Tocco da Chef</h3>
+            <p>€3.00</p>
+
+            <input type="number" id="qty" value="1" min="1">
+            <button onclick="addToCart()">Aggiungi</button>
+        </div>
+
+        <div class="cart-box">
+            <h3>Carrello</h3>
+            <p id="cartItems">Nessun prodotto</p>
+            <p id="total">Totale: €0</p>
+            <button onclick="checkout()">Procedi al pagamento</button>
+        </div>
+    </div>
+</section>
+
+<!-- SOCIAL -->
+<section id="social">
+    <div class="container">
+        <h2>Seguici</h2>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Tocco da Chef</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
